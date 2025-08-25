@@ -1,0 +1,16 @@
+{
+  "name": "zenn-content",
+  "version": "0.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kakkun61/zenn-content.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Kazuki Okamoto (岡本和樹)",
+  "scripts": {},
+  "devDependencies": {
+    "cspell": "^9.0.0",
+    "zenn-cli": "^0.2.0"
+  }
+}
