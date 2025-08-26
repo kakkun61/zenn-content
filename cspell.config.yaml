@@ -12,6 +12,15 @@ ignorePaths:
   - package-lock.json
 
 words:
+  - assocs
+  - bammen
+  - constexpr
+  - foldr
+  - iarray
+  - infixl
   - kazuki
+  - mathstrut
   - okamoto
+  - unlines
+  - unwords
   - zenn
